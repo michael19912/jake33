@@ -80,7 +80,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="font-medium group-hover:text-primary transition-colors">charleswest552@yahoo.com</p>
+                  <p className="font-medium group-hover:text-primary transition-colors">jakeandersen33@outlook.com</p>
                 </div>
               </a>
 
@@ -103,7 +103,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Location</p>
-                  <p className="font-medium">Tennessee, United States</p>
+                  <p className="font-medium">Yukon, OK, United States</p>
                 </div>
               </div>
             </div>
