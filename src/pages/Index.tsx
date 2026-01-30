@@ -16,7 +16,7 @@ const Index = () => {
   const [showAllCertifications, setShowAllCertifications] = useState(false);
 
   useEffect(() => {
-    document.title = 'Dinesh Barri | Data Analyst & Data Scientist Portfolio';
+    document.title = 'Jake Andersen | Senior Software Engineer';
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
